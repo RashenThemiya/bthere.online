@@ -20,6 +20,7 @@ export default function Footer() {
           <h4>Legal</h4>
           <Link to="/privacy-policy">Privacy Policy</Link>
           <Link to="/terms-and-conditions">Terms and Conditions</Link>
+          <Link to="/delete-account">Delete account</Link>
           <Link to="/contact">Contact us</Link>
         </nav>
       </div>

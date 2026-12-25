@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Link } from "react-router-dom";
 import {
   privacyPolicySections as sections,
   privacyPolicyLastUpdated,
@@ -27,13 +28,17 @@ export default function PrivacyPolicyPage() {
       </section>
 
       <article className="privacy-content">
-        {sections.map(({ title, paragraphs }) => (
+        {sections.map(({ title, paragraphs, link }) => (
           <section key={title}>
             <h2>{title}</h2>
 
             {paragraphs.map((paragraph, index) => (
               <p key={index}>{paragraph}</p>
             ))}
+
+            {link && (
+              <p><Link className="inline-link" to={link.to}>{link.label}</Link></p>
+            )}
           </section>
         ))}
       </article>

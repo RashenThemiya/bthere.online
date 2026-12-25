@@ -230,7 +230,7 @@ export const footerGroups = [
   ] },
 ];
 
-export const privacyPolicyLastUpdated = "10 November 2026";
+export const privacyPolicyLastUpdated = "25 December 2026";
 
 export const privacyPolicySections = [
   {
@@ -455,8 +455,10 @@ export const privacyPolicySections = [
       "You can contact Bthere to ask about information associated with your account, correct inaccurate information, request account closure or deletion, change optional marketing preferences, or report a privacy concern. We may verify the identity of the requester before taking action and explain any lawful limitations on the request.",
       "Where processing relies on consent, you may ask how to withdraw that consent. Withdrawal does not invalidate earlier lawful processing and may not prevent processing supported by another lawful ground. You can manage device permissions through your phone settings.",
       "Sri Lanka's Personal Data Protection Act is being brought into operation in stages.",
-      "Certain statutory data-subject rights and remedies may not yet be in force on the date of this version; Bthere will respond to requests in line with the laws currently in force and may offer reasonable privacy assistance voluntarily. Applicable rights and procedures will be updated as the law develops."
-    ]
+      "Certain statutory data-subject rights and remedies may not yet be in force on the date of this version; Bthere will respond to requests in line with the laws currently in force and may offer reasonable privacy assistance voluntarily. Applicable rights and procedures will be updated as the law develops.",
+      "To delete your account, submit a request at https://bthere.online/delete-account with your username, phone number, email address and reason, or email info@pentarixlabs.com. We will contact you to confirm the request and then delete the account, subject to the retention rules in section 14."
+    ],
+    "link": { "to": "/delete-account", "label": "Request account deletion" }
   },
   {
     "title": "16. Children and bookings made for other people",

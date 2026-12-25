@@ -10,6 +10,7 @@ import JoinPage from "./pages/JoinPage.jsx";
 import PrivacyPolicyPage from "./pages/PrivacyPolicyPage.jsx";
 import TermsAndConditionsPage from "./pages/TermsAndConditionsPage.jsx";
 import ContactPage from "./pages/ContactPage.jsx";
+import DeleteAccountPage from "./pages/DeleteAccountPage.jsx";
 
 export default function App() {
   const { hash, pathname } = useLocation();
@@ -37,6 +38,7 @@ export default function App() {
           <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
           <Route path="/terms-and-conditions" element={<TermsAndConditionsPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/delete-account" element={<DeleteAccountPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
         <Footer />
