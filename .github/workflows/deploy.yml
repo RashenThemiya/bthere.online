@@ -42,8 +42,11 @@ jobs:
       # SPA fallback so deep links / refreshes on routes like /contact work
       - run: cp dist/index.html dist/404.html
 
-      # Real file so /delete-account returns HTTP 200 (app stores check this URL)
-      - run: cp dist/index.html dist/delete-account.html
+      # Real files so these pages return HTTP 200 (app stores check these URLs)
+      - run: |
+          cp dist/index.html dist/delete-account.html
+          cp dist/index.html dist/privacy-policy.html
+          cp dist/index.html dist/terms-and-conditions.html
 
       - uses: actions/upload-pages-artifact@v3
         with:
