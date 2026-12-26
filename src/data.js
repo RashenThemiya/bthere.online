@@ -230,7 +230,7 @@ export const footerGroups = [
   ] },
 ];
 
-export const privacyPolicyLastUpdated = "25 December 2026";
+export const privacyPolicyLastUpdated = "27 December 2026";
 
 export const privacyPolicySections = [
   {
@@ -464,6 +464,7 @@ export const privacyPolicySections = [
     "title": "16. Children and bookings made for other people",
     "paragraphs": [
       "Accounts must be created by persons eligible to use the platform under the Terms of Service and applicable law. Where a booking involves a child or a person needing assistance, an authorized parent, guardian or representative should arrange it and provide the necessary permissions.",
+      "Customers aged sixteen or seventeen may use Bthere only with the permission and supervision of a parent or legal guardian, as explained in our Terms and Conditions. Bthere is not intended for anyone under sixteen to register or use independently.",
       "Users providing a patient's, passenger's, emergency contact's or another person's information must have the appropriate authority or other lawful grounds to do so. Bthere will take additional precautions where the data concerns children or is otherwise sensitive. If you believe a child's information was supplied improperly, please contact us."
     ]
   },
@@ -536,8 +537,11 @@ export const termsAndConditionsSections = [
   {
     title: "User Eligibility",
     paragraphs: [
-      `You may use Bthere only if you are legally capable of entering into a binding agreement under the laws that apply to you.`,
-      `Unless Bthere expressly introduces a feature intended for younger persons and provides appropriate safeguards, users must be at least eighteen years of age to independently register for and use the platform.`,
+      `You must be at least sixteen years of age to register for or use Bthere.`,
+      `If you are eighteen years of age or older, you may use Bthere only if you are legally capable of entering into a binding agreement under the laws that apply to you.`,
+      `If you are sixteen or seventeen years of age, you may use Bthere as a customer only with the permission and supervision of a parent or legal guardian who has read and accepted these Terms on your behalf. The parent or guardian is responsible for your use of the platform, including bookings and payments, to the extent permitted by applicable law.`,
+      `Service providers must be at least eighteen years of age.`,
+      `Bthere may ask for confirmation of age or of a parent or guardian’s permission, and may restrict or close an account where these requirements are not met.`,
       `By creating an account, you represent that you meet the applicable age and legal-capacity requirements.`,
     ],
   },
